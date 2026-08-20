@@ -20,7 +20,7 @@ export function About() {
           <div>
             <p className="font-mono text-[11px] tracking-[0.25em] text-neutral-400">THE PRODUCER</p>
             <h1 className="mt-6 font-dot text-5xl leading-tight tracking-[0.06em] md:text-7xl">
-              I AM <span className="text-signal">STRA</span>.
+              I AM <span className="text-signal">SKAI</span>.
             </h1>
             <p className="mt-6 max-w-[46ch] font-sans text-sm leading-relaxed text-neutral-300">
               One producer, one catalogue. Every beat on this site was made by me — afrobeats,
@@ -55,7 +55,7 @@ export function About() {
           </div>
           <img
             src={heroImage}
-            alt="Stra studio monitor with dot-matrix waveform display"
+            alt="Skai studio monitor with dot-matrix waveform display"
             className="w-full object-cover" />
           
         </div>
@@ -93,11 +93,11 @@ export function About() {
             </p>
           </div>
           <a
-            href="mailto:studio@stra.audio"
+            href="mailto:studio@skai.audio"
             className="flex items-center gap-3 bg-black px-6 py-4 font-mono text-[11px] tracking-[0.2em] text-white hover:bg-signal">
             
             <MailIcon className="h-4 w-4" strokeWidth={1.5} />
-            STUDIO@STRA.AUDIO
+            STUDIO@SKAI.AUDIO
           </a>
         </div>
       </section>

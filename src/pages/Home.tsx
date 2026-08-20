@@ -31,7 +31,7 @@ export function Home() {
           <div>
             <p className="flex items-center gap-2 font-mono text-[11px] tracking-[0.25em] text-neutral-500">
               <span className="h-1.5 w-1.5 bg-signal" aria-hidden="true" />
-              STRA (R) — {producer.tagline}
+              SKAI (R) — {producer.tagline}
             </p>
             <motion.h1
               initial={{ opacity: 0, y: 16 }}
@@ -46,7 +46,7 @@ export function Home() {
               BACK<span className="text-signal">.</span>
             </motion.h1>
             <p className="mt-6 max-w-[40ch] font-sans text-sm leading-relaxed text-neutral-600">
-              Afrobeats, amapiano and hip hop beats produced by Stra. Play a {PREVIEW_SECONDS}-second
+              Afrobeats, amapiano and hip hop beats produced by Skai. Play a {PREVIEW_SECONDS}-second
               demo of anything in the catalogue, then licence the full files instantly.
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -75,11 +75,11 @@ export function Home() {
           <div className="relative">
             <img
               src={heroImage}
-              alt="Stra studio monitor with dot-matrix waveform display"
+              alt="Skai studio monitor with dot-matrix waveform display"
               className="w-full object-cover" />
             
             <span className="absolute bottom-0 right-0 bg-white px-3 py-2 font-mono text-[10px] tracking-[0.2em]">
-              FIG.01 — STRA MONITOR
+              FIG.01 — SKAI MONITOR
             </span>
           </div>
         </div>
@@ -88,7 +88,7 @@ export function Home() {
       <Ticker
         items={[
         '30 SECOND DEMOS ON EVERY BEAT',
-        'PRODUCED BY STRA ONLY',
+        'PRODUCED BY SKAI ONLY',
         'INSTANT LICENCE PDF',
         'NEW DROP EVERY FRIDAY']
         }
@@ -220,7 +220,7 @@ export function Home() {
             to="/about"
             className="group flex items-center gap-3 border border-white px-6 py-4 font-mono text-[11px] tracking-[0.2em] hover:bg-white hover:text-black">
             
-            BOOK STRA
+            BOOK SKAI
             <ArrowRightIcon className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </div>

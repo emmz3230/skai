@@ -22,7 +22,7 @@ const columns: {title: string;items: {label: string;to: string;}[];}[] = [
 {
   title: 'STUDIO',
   items: [
-  { label: 'ABOUT STRA', to: '/about' },
+  { label: 'ABOUT SKAI', to: '/about' },
   { label: 'CUSTOM BEATS', to: '/about' },
   { label: 'CATALOGUE', to: '/beats' },
   { label: 'CART', to: '/cart' }]
@@ -36,7 +36,7 @@ export function Footer() {
       <div className="mx-auto max-w-[1440px] px-4 md:px-8">
         <div className="grid gap-10 border-b border-line py-12 md:grid-cols-4">
           <div>
-            <p className="font-dot text-3xl tracking-[0.25em]">STRA</p>
+            <p className="font-dot text-3xl tracking-[0.25em]">SKAI</p>
             <p className="mt-4 max-w-[24ch] font-mono text-[11px] leading-relaxed tracking-[0.1em] text-neutral-500">
               AFROBEATS, AMAPIANO AND HIP HOP BEATS. ONE PRODUCER. 30 SECOND DEMOS.
             </p>
@@ -61,7 +61,7 @@ export function Footer() {
           )}
         </div>
         <div className="flex flex-col gap-2 py-6 font-mono text-[10px] tracking-[0.2em] text-neutral-400 md:flex-row md:items-center md:justify-between">
-          <span>© 2026 STRA AUDIO.</span>
+          <span>© 2026 SKAI AUDIO.</span>
           <span>LAGOS → LONDON</span>
           <span className="flex items-center gap-2">
             <span className="h-2 w-2 bg-signal" aria-hidden="true" />

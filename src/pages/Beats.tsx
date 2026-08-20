@@ -58,7 +58,7 @@ export function Beats() {
       <div className="border-b border-line bg-haze">
         <div className="mx-auto max-w-[1440px] px-4 py-12 md:px-8">
           <p className="font-mono text-[11px] tracking-[0.25em] text-neutral-500">
-            BEAT STORE · PRODUCED BY STRA
+            BEAT STORE · PRODUCED BY SKAI
           </p>
           <h1 className="mt-4 font-dot text-4xl tracking-[0.1em] md:text-6xl">
             {genre === 'ALL' ? 'ALL BEATS' : genre}

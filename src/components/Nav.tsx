@@ -6,7 +6,7 @@ import { useCart } from '../contexts/CartContext';
 const links = [
 { to: '/beats', label: 'BEATS' },
 { to: '/licensing', label: 'LICENSING' },
-{ to: '/about', label: 'ABOUT STRA' }];
+{ to: '/about', label: 'ABOUT SKAI' }];
 
 
 export function Nav() {
@@ -21,8 +21,8 @@ export function Nav() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-paper/90 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-[1440px] items-center justify-between px-4 md:px-8">
-        <Link to="/" className="font-dot text-xl tracking-[0.35em] leading-none" aria-label="Stra home">
-          STRA<span className="text-signal">.</span>
+        <Link to="/" className="font-dot text-xl tracking-[0.35em] leading-none" aria-label="Skai home">
+          SKAI<span className="text-signal">.</span>
         </Link>
 
         <nav aria-label="Main" className="hidden items-center gap-8 md:flex">

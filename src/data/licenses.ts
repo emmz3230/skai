@@ -11,7 +11,7 @@ export const licenses: License[] = [
   '100,000 AUDIO STREAMS',
   '1 MUSIC VIDEO',
   'NON-PROFIT PERFORMANCES',
-  'CREDIT: PROD. BY STRA']
+  'CREDIT: PROD. BY SKAI']
 
 },
 {

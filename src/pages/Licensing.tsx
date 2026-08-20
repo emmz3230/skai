@@ -20,8 +20,8 @@ const rows: {label: string;values: (string | boolean)[];}[] = [
 
 const faqs = [
 {
-  question: 'DO I NEED TO CREDIT STRA?',
-  answer: 'Yes on every lease. Credit as "prod. by Stra" in the title or description.'
+  question: 'DO I NEED TO CREDIT SKAI?',
+  answer: 'Yes on every lease. Credit as "prod. by Skai" in the title or description.'
 },
 {
   question: 'HOW LONG IS THE FREE DEMO?',
@@ -54,7 +54,7 @@ export function Licensing() {
       <section aria-label="Licence comparison" className="mx-auto max-w-[1440px] px-4 py-12 md:px-8">
         <div className="hide-scrollbar overflow-x-auto border border-line">
           <table className="w-full min-w-[680px] border-collapse">
-            <caption className="sr-only">Comparison of Stra beat licence tiers</caption>
+            <caption className="sr-only">Comparison of Skai beat licence tiers</caption>
             <thead>
               <tr>
                 <th
